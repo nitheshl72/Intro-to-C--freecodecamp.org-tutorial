@@ -1,0 +1,16 @@
+# Build artifacts
+/bin/
+/obj/
+
+# Compiled executables
+giraffe
+
+# IDE/project files
+*.depend
+*.layout
+
+# OS-specific junk
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

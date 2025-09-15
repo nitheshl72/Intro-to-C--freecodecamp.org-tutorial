@@ -1,0 +1,3 @@
+Jim,salesman
+Pam,receptionist
+Michael, manager
